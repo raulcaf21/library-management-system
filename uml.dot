@@ -1,0 +1,29 @@
+digraph UML {
+  graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.45, ranksep=0.75, splines=polyline, fontname="DejaVu Sans", label="Kütüphane Yönetim Sistemi | UML Sınıf Diyagramı", labelloc=t, fontsize=19];
+  node [shape=record, fontname="DejaVu Sans", fontsize=10, style=filled, fillcolor="#f7fafc", color="#475569"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#475569"];
+  Client [label="{main.py (Client)|+ main()}", fillcolor="#f0f9ff"];
+  Facade [label="{LibraryFacade «Facade»|- _catalog: Catalog\l- _members: MemberRegistry\l- _loans: LoanService\l|+ add_category()\l+ add_book()\l+ register_member()\l+ borrow_book()\l+ return_book()\l+ search_books()\l+ display_catalog()\l+ category_summary()\l+ list_members()\l+ active_loans()\l+ overdue_loans()\l+ loan_history()\l}", fillcolor="#e0f2fe"];
+  Catalog [label="{Catalog|+ root: Category\l|+ add_category()\l+ add_book()\l+ find_book()\l+ search()\l}"];
+  Registry [label="{MemberRegistry|- _members: dict\l|+ register()\l+ find()\l+ list_members()\l}"];
+  LoanService [label="{LoanService|- _loans: dict\l- _history: list\l+ LOAN_DAYS = 14\l+ MAX_BOOKS = 3\l|+ borrow()\l+ return_book()\l+ active_loans()\l+ overdue_loans()\l+ history()\l}"];
+  Member [label="{Member|+ member_id: str\l+ name: str\l}"];
+  Loan [label="{Loan|+ book_id: str\l+ member_id: str\l+ borrowed_on: date\l+ due_on: date\l+ returned_on: date / None\l|+ overdue(today)\l}"];
+  Component [label="{CatalogComponent «abstract»|+ display(depth)\l+ list_books()\l}",fillcolor="#dcfce7"];
+  Book [label="{Book «Leaf»|+ book_id: str\l+ title: str\l+ author: str\l+ available: bool\l|+ display(depth)\l+ list_books()\l}",fillcolor="#f0fdf4"];
+  Category [label="{Category «Composite»|+ name: str\l- _children: list\l|+ add(component)\l+ display(depth)\l+ list_books()\l+ find_category(path)\l+ contains_category(name)\l}",fillcolor="#f0fdf4"];
+  Client -> Facade [style=dashed, label="kullanır"];
+  Facade -> Catalog [dir=both, arrowtail=diamond, arrowhead=none];
+  Facade -> Registry [dir=both, arrowtail=diamond, arrowhead=none];
+  Facade -> LoanService [dir=both, arrowtail=diamond, arrowhead=none];
+  Registry -> Member [dir=both, arrowtail=diamond, arrowhead=none, headlabel="0..*"];
+  LoanService -> Loan [dir=both, arrowtail=diamond, arrowhead=none, headlabel="0..*"];
+  Catalog -> Category [dir=both, arrowtail=diamond, arrowhead=none, label="kök"];
+  Book -> Component [arrowhead=empty];
+  Category -> Component [arrowhead=empty];
+  Category -> Component [dir=both, arrowtail=diamond, arrowhead=none, label="çocuklar (0..*)", constraint=false];
+  LoanService -> Book [style=dashed, constraint=false];
+  LoanService -> Member [style=dashed];
+  {rank=same; Catalog; Registry; LoanService}
+  {rank=same; Book; Category; Member; Loan}
+}

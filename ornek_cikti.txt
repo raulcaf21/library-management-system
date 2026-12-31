@@ -1,0 +1,129 @@
+
+=== KÜTÜPHANE YÖNETİM SİSTEMİ ===
+ 1. Kataloğu göster
+ 2. Kitap ara
+ 3. Kategori ekle
+ 4. Kitap ekle
+ 5. Üye kaydet
+ 6. Kitap ödünç ver
+ 7. Kitap iade al
+ 8. Aktif ödünçleri göster
+ 9. Üyeleri listele
+10. Gecikmiş kitaplar
+11. Ödünç işlem geçmişi
+12. Kategori istatistikleri
+ 0. Çıkış
+
+Seçim: Kütüphane/
+  Bilim/
+    Teknoloji/
+      [K01] Python Temelleri - Örnek Yazar (Müsait)
+      [K02] Algoritmaya Giriş - Örnek Yazar (Müsait)
+  Edebiyat/
+    Roman/
+      [K03] Küçük Prens - Antoine de Saint-Exupéry (Müsait)
+      [K04] İnce Memed - Yaşar Kemal (Müsait)
+  Tarih/
+    [K05] Nutuk - Mustafa Kemal Atatürk (Müsait)
+
+=== KÜTÜPHANE YÖNETİM SİSTEMİ ===
+ 1. Kataloğu göster
+ 2. Kitap ara
+ 3. Kategori ekle
+ 4. Kitap ekle
+ 5. Üye kaydet
+ 6. Kitap ödünç ver
+ 7. Kitap iade al
+ 8. Aktif ödünçleri göster
+ 9. Üyeleri listele
+10. Gecikmiş kitaplar
+11. Ödünç işlem geçmişi
+12. Kategori istatistikleri
+ 0. Çıkış
+
+Seçim: Kitap no: Üye no: Python Temelleri, Deniz Kaya adlı üyeye verildi. Son iade: 14.01.2027
+
+=== KÜTÜPHANE YÖNETİM SİSTEMİ ===
+ 1. Kataloğu göster
+ 2. Kitap ara
+ 3. Kategori ekle
+ 4. Kitap ekle
+ 5. Üye kaydet
+ 6. Kitap ödünç ver
+ 7. Kitap iade al
+ 8. Aktif ödünçleri göster
+ 9. Üyeleri listele
+10. Gecikmiş kitaplar
+11. Ödünç işlem geçmişi
+12. Kategori istatistikleri
+ 0. Çıkış
+
+Seçim: Üye no (tümü için boş): [K01] Python Temelleri - Deniz Kaya | Alış: 31.12.2026 | Son iade: 14.01.2027
+
+=== KÜTÜPHANE YÖNETİM SİSTEMİ ===
+ 1. Kataloğu göster
+ 2. Kitap ara
+ 3. Kategori ekle
+ 4. Kitap ekle
+ 5. Üye kaydet
+ 6. Kitap ödünç ver
+ 7. Kitap iade al
+ 8. Aktif ödünçleri göster
+ 9. Üyeleri listele
+10. Gecikmiş kitaplar
+11. Ödünç işlem geçmişi
+12. Kategori istatistikleri
+ 0. Çıkış
+
+Seçim: Kategori yolu (tüm katalog için boş): Bilim: 2 kitap | Müsait: 1 | Ödünçte: 1
+
+=== KÜTÜPHANE YÖNETİM SİSTEMİ ===
+ 1. Kataloğu göster
+ 2. Kitap ara
+ 3. Kategori ekle
+ 4. Kitap ekle
+ 5. Üye kaydet
+ 6. Kitap ödünç ver
+ 7. Kitap iade al
+ 8. Aktif ödünçleri göster
+ 9. Üyeleri listele
+10. Gecikmiş kitaplar
+11. Ödünç işlem geçmişi
+12. Kategori istatistikleri
+ 0. Çıkış
+
+Seçim: Kitap no: Üye no: Python Temelleri iade alındı.
+
+=== KÜTÜPHANE YÖNETİM SİSTEMİ ===
+ 1. Kataloğu göster
+ 2. Kitap ara
+ 3. Kategori ekle
+ 4. Kitap ekle
+ 5. Üye kaydet
+ 6. Kitap ödünç ver
+ 7. Kitap iade al
+ 8. Aktif ödünçleri göster
+ 9. Üyeleri listele
+10. Gecikmiş kitaplar
+11. Ödünç işlem geçmişi
+12. Kategori istatistikleri
+ 0. Çıkış
+
+Seçim: Üye no (tümü için boş): [K01] Python Temelleri - Deniz Kaya | Alış: 31.12.2026 | Son iade: 14.01.2027 | İade: 31.12.2026
+
+=== KÜTÜPHANE YÖNETİM SİSTEMİ ===
+ 1. Kataloğu göster
+ 2. Kitap ara
+ 3. Kategori ekle
+ 4. Kitap ekle
+ 5. Üye kaydet
+ 6. Kitap ödünç ver
+ 7. Kitap iade al
+ 8. Aktif ödünçleri göster
+ 9. Üyeleri listele
+10. Gecikmiş kitaplar
+11. Ödünç işlem geçmişi
+12. Kategori istatistikleri
+ 0. Çıkış
+
+Seçim: Program kapatıldı.
